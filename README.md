@@ -1,19 +1,19 @@
 # Test Claude Workspace
 
-A practise space for experimenting with Claude Code and GitHub.
+A practice space for experimenting with Claude Code and GitHub.
 
-## Geting Started
+## Getting Started
 
-1. Clone this repositry
-2. Open in your favorit editor
+1. Clone this repository
+2. Open in your favorite editor
 3. Start experimenting!
 
-## Fetures
+## Features
 
 - Simple and clean structure
 - Easy to understand
-- Great for learing
+- Great for learning
 
-## Lisence
+## License
 
 MIT
